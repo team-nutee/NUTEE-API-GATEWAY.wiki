@@ -1,5 +1,6 @@
 # POST
 
+
 ## GET /sns/post/all
 
 ## GET /sns/post/
@@ -32,6 +33,7 @@
 
 # USER
 
+
 ## GET /sns/user/{userId}
 
 ## GET /sns/user/{userId}/post
@@ -46,12 +48,15 @@
 
 # UPLOAD
 
+
 ## POST /sns/upload - formData key:"files" value:{업로드할 이미지}
 
 # SEARCH
 
+
 ## GET /sns/search/{text}
 
 # HASHTAG
+
 
 ## GET /sns/hashtag/{tag}
