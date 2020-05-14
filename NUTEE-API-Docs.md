@@ -1,4 +1,4 @@
-## common_url = "http://nutee.kr:8080"
+# AUTH
 
 ## POST /auth/signup
 
